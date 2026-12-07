@@ -1,8 +1,8 @@
 # LeetCode Index
 
-Total solved: **49**
+Total solved: **50**
 
-## Arrays (4)
+## Arrays (5)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -10,6 +10,7 @@ Total solved: **49**
 | 14 | [Longest Common Prefix](LeetCode/Arrays/0014-longest-common-prefix) | Easy |
 | 26 | [Remove Duplicates from Sorted Array](LeetCode/Arrays/0026-remove-duplicates-from-sorted-array) | Easy |
 | 27 | [Remove Element](LeetCode/Arrays/0027-remove-element) | Easy |
+| 35 | [Search Insert Position](LeetCode/Arrays/0035-search-insert-position) | Easy |
 
 ## Hashing (5)
 
