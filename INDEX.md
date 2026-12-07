@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **61**
+Total solved: **62**
 
 ## Arrays (12)
 
@@ -19,7 +19,7 @@ Total solved: **61**
 | 2048 | [Build Array from Permutation](LeetCode/Arrays/2048-build-array-from-permutation) | Easy |
 | 2058 | [Concatenation of Array](LeetCode/Arrays/2058-concatenation-of-array) | Easy |
 
-## Hashing (9)
+## Hashing (10)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -28,6 +28,7 @@ Total solved: **61**
 | 202 | [Happy Number](LeetCode/Hashing/0202-happy-number) | Easy |
 | 205 | [Isomorphic Strings](LeetCode/Hashing/0205-isomorphic-strings) | Easy |
 | 217 | [Contains Duplicate](LeetCode/Hashing/0217-contains-duplicate) | Easy |
+| 242 | [Valid Anagram](LeetCode/Hashing/0242-valid-anagram) | Easy |
 | 290 | [Word Pattern](LeetCode/Hashing/0290-word-pattern) | Easy |
 | 349 | [Intersection of Two Arrays](LeetCode/Hashing/0349-intersection-of-two-arrays) | Easy |
 | 350 | [Intersection of Two Arrays II](LeetCode/Hashing/0350-intersection-of-two-arrays-ii) | Easy |
