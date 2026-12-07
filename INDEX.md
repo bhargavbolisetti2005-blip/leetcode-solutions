@@ -1,8 +1,8 @@
 # LeetCode Index
 
-Total solved: **60**
+Total solved: **61**
 
-## Arrays (11)
+## Arrays (12)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -17,6 +17,7 @@ Total solved: **60**
 | 1574 | [Maximum Product of Two Elements in an Array](LeetCode/Arrays/1574-maximum-product-of-two-elements-in-an-array) | Easy |
 | 1603 | [Running Sum of 1d Array](LeetCode/Arrays/1603-running-sum-of-1d-array) | Easy |
 | 2048 | [Build Array from Permutation](LeetCode/Arrays/2048-build-array-from-permutation) | Easy |
+| 2058 | [Concatenation of Array](LeetCode/Arrays/2058-concatenation-of-array) | Easy |
 
 ## Hashing (9)
 
