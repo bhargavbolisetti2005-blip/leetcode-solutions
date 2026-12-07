@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **55**
+Total solved: **56**
 
 ## Arrays (7)
 
@@ -14,7 +14,7 @@ Total solved: **55**
 | 66 | [Plus One](LeetCode/Arrays/0066-plus-one) | Easy |
 | 136 | [Single Number](LeetCode/Arrays/0136-single-number) | Easy |
 
-## Hashing (8)
+## Hashing (9)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -25,6 +25,7 @@ Total solved: **55**
 | 217 | [Contains Duplicate](LeetCode/Hashing/0217-contains-duplicate) | Easy |
 | 290 | [Word Pattern](LeetCode/Hashing/0290-word-pattern) | Easy |
 | 349 | [Intersection of Two Arrays](LeetCode/Hashing/0349-intersection-of-two-arrays) | Easy |
+| 350 | [Intersection of Two Arrays II](LeetCode/Hashing/0350-intersection-of-two-arrays-ii) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
 ## SQL (40)
