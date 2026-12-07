@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **65**
+Total solved: **66**
 
 ## Arrays (13)
 
@@ -81,3 +81,9 @@ Total solved: **65**
 | 1268 | [Market Analysis I](LeetCode/SQL/1268-market-analysis-i) | Medium |
 | 1278 | [Product Price at a Given Date](LeetCode/SQL/1278-product-price-at-a-given-date) | Medium |
 | 1292 | [Immediate Food Delivery II](LeetCode/SQL/1292-immediate-food-delivery-ii) | Medium |
+
+## TwoPointers (1)
+
+| # | Problem | Difficulty |
+|---|---------|------------|
+| 5 | [Longest Palindromic Substring](LeetCode/TwoPointers/0005-longest-palindromic-substring) | Medium |
