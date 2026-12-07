@@ -1,8 +1,8 @@
 # LeetCode Index
 
-Total solved: **59**
+Total solved: **60**
 
-## Arrays (10)
+## Arrays (11)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -16,6 +16,7 @@ Total solved: **59**
 | 748 | [Largest Number At Least Twice of Others](LeetCode/Arrays/0748-largest-number-at-least-twice-of-others) | Easy |
 | 1574 | [Maximum Product of Two Elements in an Array](LeetCode/Arrays/1574-maximum-product-of-two-elements-in-an-array) | Easy |
 | 1603 | [Running Sum of 1d Array](LeetCode/Arrays/1603-running-sum-of-1d-array) | Easy |
+| 2048 | [Build Array from Permutation](LeetCode/Arrays/2048-build-array-from-permutation) | Easy |
 
 ## Hashing (9)
 
