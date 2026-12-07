@@ -1,6 +1,12 @@
 # LeetCode Index
 
-Total solved: **44**
+Total solved: **45**
+
+## Arrays (1)
+
+| # | Problem | Difficulty |
+|---|---------|------------|
+| 4 | [Median of Two Sorted Arrays](LeetCode/Arrays/0004-median-of-two-sorted-arrays) | Hard |
 
 ## Hashing (4)
 
