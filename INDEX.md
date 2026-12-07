@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **45**
+Total solved: **46**
 
 ## Arrays (1)
 
@@ -8,10 +8,11 @@ Total solved: **45**
 |---|---------|------------|
 | 4 | [Median of Two Sorted Arrays](LeetCode/Arrays/0004-median-of-two-sorted-arrays) | Hard |
 
-## Hashing (4)
+## Hashing (5)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
+| 1 | [Two Sum](LeetCode/Hashing/0001-two-sum) | Easy |
 | 202 | [Happy Number](LeetCode/Hashing/0202-happy-number) | Easy |
 | 205 | [Isomorphic Strings](LeetCode/Hashing/0205-isomorphic-strings) | Easy |
 | 290 | [Word Pattern](LeetCode/Hashing/0290-word-pattern) | Easy |
