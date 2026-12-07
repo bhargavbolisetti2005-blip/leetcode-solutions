@@ -1,0 +1,57 @@
+# LeetCode Index
+
+Total solved: **44**
+
+## Hashing (4)
+
+| # | Problem | Difficulty |
+|---|---------|------------|
+| 202 | [Happy Number](LeetCode/Hashing/0202-happy-number) | Easy |
+| 205 | [Isomorphic Strings](LeetCode/Hashing/0205-isomorphic-strings) | Easy |
+| 290 | [Word Pattern](LeetCode/Hashing/0290-word-pattern) | Easy |
+| 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
+
+## SQL (40)
+
+| # | Problem | Difficulty |
+|---|---------|------------|
+| 175 | [Combine Two Tables](LeetCode/SQL/0175-combine-two-tables) | Easy |
+| 176 | [Second Highest Salary](LeetCode/SQL/0176-second-highest-salary) | Medium |
+| 177 | [Nth Highest Salary](LeetCode/SQL/0177-nth-highest-salary) | Medium |
+| 178 | [Rank Scores](LeetCode/SQL/0178-rank-scores) | Medium |
+| 180 | [Consecutive Numbers](LeetCode/SQL/0180-consecutive-numbers) | Medium |
+| 181 | [Employees Earning More Than Their Managers](LeetCode/SQL/0181-employees-earning-more-than-their-managers) | Easy |
+| 182 | [Duplicate Emails](LeetCode/SQL/0182-duplicate-emails) | Easy |
+| 183 | [Customers Who Never Order](LeetCode/SQL/0183-customers-who-never-order) | Easy |
+| 184 | [Department Highest Salary](LeetCode/SQL/0184-department-highest-salary) | Medium |
+| 185 | [Department Top Three Salaries](LeetCode/SQL/0185-department-top-three-salaries) | Hard |
+| 196 | [Delete Duplicate Emails](LeetCode/SQL/0196-delete-duplicate-emails) | Easy |
+| 197 | [Rising Temperature](LeetCode/SQL/0197-rising-temperature) | Easy |
+| 570 | [Managers with at Least 5 Direct Reports](LeetCode/SQL/0570-managers-with-at-least-5-direct-reports) | Medium |
+| 577 | [Employee Bonus](LeetCode/SQL/0577-employee-bonus) | Easy |
+| 584 | [Find Customer Referee](LeetCode/SQL/0584-find-customer-referee) | Easy |
+| 585 | [Investments in 2016](LeetCode/SQL/0585-investments-in-2016) | Medium |
+| 586 | [Customer Placing the Largest Number of Orders](LeetCode/SQL/0586-customer-placing-the-largest-number-of-orders) | Easy |
+| 595 | [Big Countries](LeetCode/SQL/0595-big-countries) | Easy |
+| 596 | [Classes With at Least 5 Students](LeetCode/SQL/0596-classes-with-at-least-5-students) | Easy |
+| 602 | [Friend Requests II: Who Has the Most Friends](LeetCode/SQL/0602-friend-requests-ii-who-has-the-most-friends) | Medium |
+| 607 | [Sales Person](LeetCode/SQL/0607-sales-person) | Easy |
+| 608 | [Tree Node](LeetCode/SQL/0608-tree-node) | Medium |
+| 610 | [Triangle Judgement](LeetCode/SQL/0610-triangle-judgement) | Easy |
+| 619 | [Biggest Single Number](LeetCode/SQL/0619-biggest-single-number) | Easy |
+| 620 | [Not Boring Movies](LeetCode/SQL/0620-not-boring-movies) | Easy |
+| 626 | [Exchange Seats](LeetCode/SQL/0626-exchange-seats) | Medium |
+| 627 | [Swap Sex of Employees](LeetCode/SQL/0627-swap-sex-of-employees) | Easy |
+| 1135 | [Customers Who Bought All Products](LeetCode/SQL/1135-customers-who-bought-all-products) | Medium |
+| 1136 | [Actors and Directors Who Cooperated At Least Three Times](LeetCode/SQL/1136-actors-and-directors-who-cooperated-at-least-three-times) | Easy |
+| 1153 | [Product Sales Analysis I](LeetCode/SQL/1153-product-sales-analysis-i) | Easy |
+| 1155 | [Product Sales Analysis III](LeetCode/SQL/1155-product-sales-analysis-iii) | Medium |
+| 1161 | [Project Employees I](LeetCode/SQL/1161-project-employees-i) | Easy |
+| 1174 | [Sales Analysis III](LeetCode/SQL/1174-sales-analysis-iii) | Easy |
+| 1179 | [Game Play Analysis I](LeetCode/SQL/1179-game-play-analysis-i) | Easy |
+| 1182 | [Game Play Analysis IV](LeetCode/SQL/1182-game-play-analysis-iv) | Medium |
+| 1245 | [User Activity for the Past 30 Days I](LeetCode/SQL/1245-user-activity-for-the-past-30-days-i) | Easy |
+| 1258 | [Article Views I](LeetCode/SQL/1258-article-views-i) | Easy |
+| 1268 | [Market Analysis I](LeetCode/SQL/1268-market-analysis-i) | Medium |
+| 1278 | [Product Price at a Given Date](LeetCode/SQL/1278-product-price-at-a-given-date) | Medium |
+| 1292 | [Immediate Food Delivery II](LeetCode/SQL/1292-immediate-food-delivery-ii) | Medium |
