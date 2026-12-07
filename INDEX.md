@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **53**
+Total solved: **54**
 
 ## Arrays (7)
 
@@ -14,7 +14,7 @@ Total solved: **53**
 | 66 | [Plus One](LeetCode/Arrays/0066-plus-one) | Easy |
 | 136 | [Single Number](LeetCode/Arrays/0136-single-number) | Easy |
 
-## Hashing (6)
+## Hashing (7)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -22,6 +22,7 @@ Total solved: **53**
 | 169 | [Majority Element](LeetCode/Hashing/0169-majority-element) | Easy |
 | 202 | [Happy Number](LeetCode/Hashing/0202-happy-number) | Easy |
 | 205 | [Isomorphic Strings](LeetCode/Hashing/0205-isomorphic-strings) | Easy |
+| 217 | [Contains Duplicate](LeetCode/Hashing/0217-contains-duplicate) | Easy |
 | 290 | [Word Pattern](LeetCode/Hashing/0290-word-pattern) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
