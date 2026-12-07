@@ -1,14 +1,15 @@
 # LeetCode Index
 
-Total solved: **48**
+Total solved: **49**
 
-## Arrays (3)
+## Arrays (4)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
 | 4 | [Median of Two Sorted Arrays](LeetCode/Arrays/0004-median-of-two-sorted-arrays) | Hard |
 | 14 | [Longest Common Prefix](LeetCode/Arrays/0014-longest-common-prefix) | Easy |
 | 26 | [Remove Duplicates from Sorted Array](LeetCode/Arrays/0026-remove-duplicates-from-sorted-array) | Easy |
+| 27 | [Remove Element](LeetCode/Arrays/0027-remove-element) | Easy |
 
 ## Hashing (5)
 
