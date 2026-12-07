@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **62**
+Total solved: **63**
 
 ## Arrays (12)
 
@@ -19,7 +19,7 @@ Total solved: **62**
 | 2048 | [Build Array from Permutation](LeetCode/Arrays/2048-build-array-from-permutation) | Easy |
 | 2058 | [Concatenation of Array](LeetCode/Arrays/2058-concatenation-of-array) | Easy |
 
-## Hashing (10)
+## Hashing (11)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -32,6 +32,7 @@ Total solved: **62**
 | 290 | [Word Pattern](LeetCode/Hashing/0290-word-pattern) | Easy |
 | 349 | [Intersection of Two Arrays](LeetCode/Hashing/0349-intersection-of-two-arrays) | Easy |
 | 350 | [Intersection of Two Arrays II](LeetCode/Hashing/0350-intersection-of-two-arrays-ii) | Easy |
+| 383 | [Ransom Note](LeetCode/Hashing/0383-ransom-note) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
 ## SQL (40)
