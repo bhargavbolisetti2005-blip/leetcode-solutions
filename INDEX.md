@@ -1,8 +1,8 @@
 # LeetCode Index
 
-Total solved: **50**
+Total solved: **51**
 
-## Arrays (5)
+## Arrays (6)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -11,6 +11,7 @@ Total solved: **50**
 | 26 | [Remove Duplicates from Sorted Array](LeetCode/Arrays/0026-remove-duplicates-from-sorted-array) | Easy |
 | 27 | [Remove Element](LeetCode/Arrays/0027-remove-element) | Easy |
 | 35 | [Search Insert Position](LeetCode/Arrays/0035-search-insert-position) | Easy |
+| 66 | [Plus One](LeetCode/Arrays/0066-plus-one) | Easy |
 
 ## Hashing (5)
 
