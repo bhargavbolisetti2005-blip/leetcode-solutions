@@ -1,8 +1,8 @@
 # LeetCode Index
 
-Total solved: **56**
+Total solved: **57**
 
-## Arrays (7)
+## Arrays (8)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -13,6 +13,7 @@ Total solved: **56**
 | 35 | [Search Insert Position](LeetCode/Arrays/0035-search-insert-position) | Easy |
 | 66 | [Plus One](LeetCode/Arrays/0066-plus-one) | Easy |
 | 136 | [Single Number](LeetCode/Arrays/0136-single-number) | Easy |
+| 748 | [Largest Number At Least Twice of Others](LeetCode/Arrays/0748-largest-number-at-least-twice-of-others) | Easy |
 
 ## Hashing (9)
 
