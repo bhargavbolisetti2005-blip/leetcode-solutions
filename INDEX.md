@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **66**
+Total solved: **67**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **66**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (40)
+## SQL (41)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -81,6 +81,7 @@ Total solved: **66**
 | 1268 | [Market Analysis I](LeetCode/SQL/1268-market-analysis-i) | Medium |
 | 1278 | [Product Price at a Given Date](LeetCode/SQL/1278-product-price-at-a-given-date) | Medium |
 | 1292 | [Immediate Food Delivery II](LeetCode/SQL/1292-immediate-food-delivery-ii) | Medium |
+| 1301 | [Reformat Department Table](LeetCode/SQL/1301-reformat-department-table) | Easy |
 
 ## TwoPointers (1)
 
