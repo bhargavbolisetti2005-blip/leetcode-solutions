@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **68**
+Total solved: **69**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **68**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (42)
+## SQL (43)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -83,6 +83,7 @@ Total solved: **68**
 | 1292 | [Immediate Food Delivery II](LeetCode/SQL/1292-immediate-food-delivery-ii) | Medium |
 | 1301 | [Reformat Department Table](LeetCode/SQL/1301-reformat-department-table) | Easy |
 | 1317 | [Monthly Transactions I](LeetCode/SQL/1317-monthly-transactions-i) | Medium |
+| 1327 | [Last Person to Fit in the Bus](LeetCode/SQL/1327-last-person-to-fit-in-the-bus) | Medium |
 
 ## TwoPointers (1)
 
