@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **70**
+Total solved: **71**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **70**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (44)
+## SQL (45)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -85,6 +85,7 @@ Total solved: **70**
 | 1317 | [Monthly Transactions I](LeetCode/SQL/1317-monthly-transactions-i) | Medium |
 | 1327 | [Last Person to Fit in the Bus](LeetCode/SQL/1327-last-person-to-fit-in-the-bus) | Medium |
 | 1338 | [Queries Quality and Percentage](LeetCode/SQL/1338-queries-quality-and-percentage) | Easy |
+| 3932 | [Find COVID Recovery Patients](LeetCode/SQL/3932-find-covid-recovery-patients) | Medium |
 
 ## TwoPointers (1)
 
