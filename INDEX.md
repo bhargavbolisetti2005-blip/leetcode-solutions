@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **76**
+Total solved: **77**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **76**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (50)
+## SQL (51)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -85,6 +85,7 @@ Total solved: **76**
 | 1317 | [Monthly Transactions I](LeetCode/SQL/1317-monthly-transactions-i) | Medium |
 | 1327 | [Last Person to Fit in the Bus](LeetCode/SQL/1327-last-person-to-fit-in-the-bus) | Medium |
 | 1338 | [Queries Quality and Percentage](LeetCode/SQL/1338-queries-quality-and-percentage) | Easy |
+| 2087 | [Confirmation Rate](LeetCode/SQL/2087-confirmation-rate) | Medium |
 | 3530 | [Odd and Even Transactions](LeetCode/SQL/3530-odd-and-even-transactions) | Medium |
 | 3816 | [DNA Pattern Recognition](LeetCode/SQL/3816-dna-pattern-recognition) | Medium |
 | 3848 | [Analyze Subscription Conversion](LeetCode/SQL/3848-analyze-subscription-conversion) | Medium |
