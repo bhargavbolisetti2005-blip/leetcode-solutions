@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **84**
+Total solved: **85**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **84**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (58)
+## SQL (59)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -90,6 +90,7 @@ Total solved: **84**
 | 1523 | [Capital Gain/Loss](LeetCode/SQL/1523-capital-gainloss) | Medium |
 | 2057 | [Count Salary Categories](LeetCode/SQL/2057-count-salary-categories) | Medium |
 | 2087 | [Confirmation Rate](LeetCode/SQL/2087-confirmation-rate) | Medium |
+| 2127 | [Employees Whose Manager Left the Company](LeetCode/SQL/2127-employees-whose-manager-left-the-company) | Easy |
 | 3530 | [Odd and Even Transactions](LeetCode/SQL/3530-odd-and-even-transactions) | Medium |
 | 3782 | [Find Valid Emails](LeetCode/SQL/3782-find-valid-emails) | Easy |
 | 3803 | [Find Products with Valid Serial Numbers](LeetCode/SQL/3803-find-products-with-valid-serial-numbers) | Easy |
