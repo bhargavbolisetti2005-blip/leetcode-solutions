@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **81**
+Total solved: **82**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **81**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (55)
+## SQL (56)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -94,6 +94,7 @@ Total solved: **81**
 | 3816 | [DNA Pattern Recognition](LeetCode/SQL/3816-dna-pattern-recognition) | Medium |
 | 3848 | [Analyze Subscription Conversion](LeetCode/SQL/3848-analyze-subscription-conversion) | Medium |
 | 3898 | [Seasonal Sales Analysis](LeetCode/SQL/3898-seasonal-sales-analysis) | Medium |
+| 3910 | [Find Books with No Available Copies](LeetCode/SQL/3910-find-books-with-no-available-copies) | Easy |
 | 3921 | [Find Consistently Improving Employees](LeetCode/SQL/3921-find-consistently-improving-employees) | Medium |
 | 3932 | [Find COVID Recovery Patients](LeetCode/SQL/3932-find-covid-recovery-patients) | Medium |
 
