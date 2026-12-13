@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **91**
+Total solved: **92**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **91**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (65)
+## SQL (66)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -94,6 +94,7 @@ Total solved: **91**
 | 1827 | [Invalid Tweets](LeetCode/SQL/1827-invalid-tweets) | Easy |
 | 1837 | [Daily Leads and Partners](LeetCode/SQL/1837-daily-leads-and-partners) | Easy |
 | 1877 | [Find Followers Count](LeetCode/SQL/1877-find-followers-count) | Easy |
+| 1882 | [The Number of Employees Which Report to Each Employee](LeetCode/SQL/1882-the-number-of-employees-which-report-to-each-employee) | Easy |
 | 2057 | [Count Salary Categories](LeetCode/SQL/2057-count-salary-categories) | Medium |
 | 2087 | [Confirmation Rate](LeetCode/SQL/2087-confirmation-rate) | Medium |
 | 2127 | [Employees Whose Manager Left the Company](LeetCode/SQL/2127-employees-whose-manager-left-the-company) | Easy |
