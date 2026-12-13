@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **93**
+Total solved: **94**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **93**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (67)
+## SQL (68)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -96,6 +96,7 @@ Total solved: **93**
 | 1877 | [Find Followers Count](LeetCode/SQL/1877-find-followers-count) | Easy |
 | 1882 | [The Number of Employees Which Report to Each Employee](LeetCode/SQL/1882-the-number-of-employees-which-report-to-each-employee) | Easy |
 | 1892 | [Find Total Time Spent by Each Employee](LeetCode/SQL/1892-find-total-time-spent-by-each-employee) | Easy |
+| 1908 | [Recyclable and Low Fat Products](LeetCode/SQL/1908-recyclable-and-low-fat-products) | Easy |
 | 2057 | [Count Salary Categories](LeetCode/SQL/2057-count-salary-categories) | Medium |
 | 2087 | [Confirmation Rate](LeetCode/SQL/2087-confirmation-rate) | Medium |
 | 2127 | [Employees Whose Manager Left the Company](LeetCode/SQL/2127-employees-whose-manager-left-the-company) | Easy |
