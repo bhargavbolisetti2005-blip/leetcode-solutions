@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **87**
+Total solved: **88**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **87**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (61)
+## SQL (62)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -90,6 +90,7 @@ Total solved: **87**
 | 1523 | [Capital Gain/Loss](LeetCode/SQL/1523-capital-gainloss) | Medium |
 | 1773 | [Percentage of Users Attended a Contest](LeetCode/SQL/1773-percentage-of-users-attended-a-contest) | Easy |
 | 1801 | [Average Time of Process per Machine](LeetCode/SQL/1801-average-time-of-process-per-machine) | Easy |
+| 1811 | [Fix Names in a Table](LeetCode/SQL/1811-fix-names-in-a-table) | Easy |
 | 2057 | [Count Salary Categories](LeetCode/SQL/2057-count-salary-categories) | Medium |
 | 2087 | [Confirmation Rate](LeetCode/SQL/2087-confirmation-rate) | Medium |
 | 2127 | [Employees Whose Manager Left the Company](LeetCode/SQL/2127-employees-whose-manager-left-the-company) | Easy |
