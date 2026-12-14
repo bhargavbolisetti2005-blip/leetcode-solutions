@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **104**
+Total solved: **105**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **104**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (78)
+## SQL (79)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -93,6 +93,7 @@ Total solved: **104**
 | 1509 | [Replace Employee ID With The Unique Identifier](LeetCode/SQL/1509-replace-employee-id-with-the-unique-identifier) | Easy |
 | 1523 | [Capital Gain/Loss](LeetCode/SQL/1523-capital-gainloss) | Medium |
 | 1541 | [Top Travellers](LeetCode/SQL/1541-top-travellers) | Easy |
+| 1625 | [Group Sold Products By The Date](LeetCode/SQL/1625-group-sold-products-by-the-date) | Easy |
 | 1773 | [Percentage of Users Attended a Contest](LeetCode/SQL/1773-percentage-of-users-attended-a-contest) | Easy |
 | 1801 | [Average Time of Process per Machine](LeetCode/SQL/1801-average-time-of-process-per-machine) | Easy |
 | 1811 | [Fix Names in a Table](LeetCode/SQL/1811-fix-names-in-a-table) | Easy |
