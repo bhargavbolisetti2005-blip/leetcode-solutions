@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **98**
+Total solved: **99**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **98**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (72)
+## SQL (73)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -103,6 +103,7 @@ Total solved: **98**
 | 2041 | [The Latest Login in 2020](LeetCode/SQL/2041-the-latest-login-in-2020) | Easy |
 | 2057 | [Count Salary Categories](LeetCode/SQL/2057-count-salary-categories) | Medium |
 | 2087 | [Confirmation Rate](LeetCode/SQL/2087-confirmation-rate) | Medium |
+| 2110 | [Employees With Missing Information](LeetCode/SQL/2110-employees-with-missing-information) | Easy |
 | 2127 | [Employees Whose Manager Left the Company](LeetCode/SQL/2127-employees-whose-manager-left-the-company) | Easy |
 | 3530 | [Odd and Even Transactions](LeetCode/SQL/3530-odd-and-even-transactions) | Medium |
 | 3782 | [Find Valid Emails](LeetCode/SQL/3782-find-valid-emails) | Easy |
