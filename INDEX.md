@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **96**
+Total solved: **97**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **96**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (70)
+## SQL (71)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -98,6 +98,7 @@ Total solved: **96**
 | 1892 | [Find Total Time Spent by Each Employee](LeetCode/SQL/1892-find-total-time-spent-by-each-employee) | Easy |
 | 1908 | [Recyclable and Low Fat Products](LeetCode/SQL/1908-recyclable-and-low-fat-products) | Easy |
 | 1942 | [Primary Department for Each Employee](LeetCode/SQL/1942-primary-department-for-each-employee) | Easy |
+| 1948 | [Rearrange Products Table](LeetCode/SQL/1948-rearrange-products-table) | Easy |
 | 2024 | [Calculate Special Bonus](LeetCode/SQL/2024-calculate-special-bonus) | Easy |
 | 2057 | [Count Salary Categories](LeetCode/SQL/2057-count-salary-categories) | Medium |
 | 2087 | [Confirmation Rate](LeetCode/SQL/2087-confirmation-rate) | Medium |
