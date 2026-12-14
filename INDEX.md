@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **101**
+Total solved: **102**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **101**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (75)
+## SQL (76)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -88,6 +88,7 @@ Total solved: **101**
 | 1390 | [Average Selling Price](LeetCode/SQL/1390-average-selling-price) | Easy |
 | 1415 | [Students and Examinations](LeetCode/SQL/1415-students-and-examinations) | Easy |
 | 1452 | [Restaurant Growth](LeetCode/SQL/1452-restaurant-growth) | Medium |
+| 1462 | [List the Products Ordered in a Period](LeetCode/SQL/1462-list-the-products-ordered-in-a-period) | Easy |
 | 1480 | [Movie Rating](LeetCode/SQL/1480-movie-rating) | Medium |
 | 1523 | [Capital Gain/Loss](LeetCode/SQL/1523-capital-gainloss) | Medium |
 | 1773 | [Percentage of Users Attended a Contest](LeetCode/SQL/1773-percentage-of-users-attended-a-contest) | Easy |
