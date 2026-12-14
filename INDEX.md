@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **97**
+Total solved: **98**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **97**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (71)
+## SQL (72)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -100,6 +100,7 @@ Total solved: **97**
 | 1942 | [Primary Department for Each Employee](LeetCode/SQL/1942-primary-department-for-each-employee) | Easy |
 | 1948 | [Rearrange Products Table](LeetCode/SQL/1948-rearrange-products-table) | Easy |
 | 2024 | [Calculate Special Bonus](LeetCode/SQL/2024-calculate-special-bonus) | Easy |
+| 2041 | [The Latest Login in 2020](LeetCode/SQL/2041-the-latest-login-in-2020) | Easy |
 | 2057 | [Count Salary Categories](LeetCode/SQL/2057-count-salary-categories) | Medium |
 | 2087 | [Confirmation Rate](LeetCode/SQL/2087-confirmation-rate) | Medium |
 | 2127 | [Employees Whose Manager Left the Company](LeetCode/SQL/2127-employees-whose-manager-left-the-company) | Easy |
