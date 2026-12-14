@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **99**
+Total solved: **100**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **99**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (73)
+## SQL (74)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -85,6 +85,7 @@ Total solved: **99**
 | 1317 | [Monthly Transactions I](LeetCode/SQL/1317-monthly-transactions-i) | Medium |
 | 1327 | [Last Person to Fit in the Bus](LeetCode/SQL/1327-last-person-to-fit-in-the-bus) | Medium |
 | 1338 | [Queries Quality and Percentage](LeetCode/SQL/1338-queries-quality-and-percentage) | Easy |
+| 1390 | [Average Selling Price](LeetCode/SQL/1390-average-selling-price) | Easy |
 | 1452 | [Restaurant Growth](LeetCode/SQL/1452-restaurant-growth) | Medium |
 | 1480 | [Movie Rating](LeetCode/SQL/1480-movie-rating) | Medium |
 | 1523 | [Capital Gain/Loss](LeetCode/SQL/1523-capital-gainloss) | Medium |
