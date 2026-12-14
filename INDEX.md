@@ -1,6 +1,6 @@
 # LeetCode Index
 
-Total solved: **102**
+Total solved: **103**
 
 ## Arrays (13)
 
@@ -37,7 +37,7 @@ Total solved: **102**
 | 387 | [First Unique Character in a String](LeetCode/Hashing/0387-first-unique-character-in-a-string) | Easy |
 | 451 | [Sort Characters By Frequency](LeetCode/Hashing/0451-sort-characters-by-frequency) | Medium |
 
-## SQL (76)
+## SQL (77)
 
 | # | Problem | Difficulty |
 |---|---------|------------|
@@ -90,6 +90,7 @@ Total solved: **102**
 | 1452 | [Restaurant Growth](LeetCode/SQL/1452-restaurant-growth) | Medium |
 | 1462 | [List the Products Ordered in a Period](LeetCode/SQL/1462-list-the-products-ordered-in-a-period) | Easy |
 | 1480 | [Movie Rating](LeetCode/SQL/1480-movie-rating) | Medium |
+| 1509 | [Replace Employee ID With The Unique Identifier](LeetCode/SQL/1509-replace-employee-id-with-the-unique-identifier) | Easy |
 | 1523 | [Capital Gain/Loss](LeetCode/SQL/1523-capital-gainloss) | Medium |
 | 1773 | [Percentage of Users Attended a Contest](LeetCode/SQL/1773-percentage-of-users-attended-a-contest) | Easy |
 | 1801 | [Average Time of Process per Machine](LeetCode/SQL/1801-average-time-of-process-per-machine) | Easy |
